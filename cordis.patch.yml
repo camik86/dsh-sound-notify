@@ -1,0 +1,8 @@
+- insert:
+    - id: sound-notify
+      name: dsh-sound-notify
+      config:
+        enabled: true
+        sound: system
+        cooldownMs: 1200
+        notifySubagents: true

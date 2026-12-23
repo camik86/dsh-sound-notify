@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sound on turn end",
+    "description": "Plays a short system chime on this machine when any agent finishes a turn, including a long background job that ends one. The sound comes from the Host, so it also plays for sessions the page is not showing."
+  }
+}

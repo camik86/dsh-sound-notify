@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Bell">
+  <circle cx="18" cy="8.4" r="1.5" fill="#b4673a"/>
+  <path fill="#b4673a" d="M18 10.2a6.9 6.9 0 0 1 6.9 6.9v4.3l1.7 2.7c.5.9-.1 2-1.1 2H10.5c-1 0-1.6-1.1-1.1-2l1.7-2.7v-4.3a6.9 6.9 0 0 1 6.9-6.9Z"/>
+  <circle cx="18" cy="27.5" r="1.8" fill="#b4673a"/>
+</svg>
