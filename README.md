@@ -9,7 +9,7 @@
 - 监听 Host 的 `agent/status`，在同一个代理从 `running` 转到 `idle` 时响一次。
 - 响铃在 Host 端执行，所以等待后台任务结束的长回合、后台会话或定时任务也有效。
 - 默认有 1200 ms 冷却时间，多个代理同时结束只响一次。
-- 可以独立关闭子代理提示音，不影响主代理或其他通知。
+- 可以独立关闭子代理提示音（默认开启），不影响主代理或其他通知。
 - 提供 `system`、`beep` 以及自定义音频文件路径三种声音模式；播放进程不阻塞代理主循环。
 
 ## 安装
@@ -24,7 +24,7 @@ plugin_manager install_bundle github:camik86/dsh-sound-notify
 dsh plugin --profile desktop add github:camik86/dsh-sound-notify
 ```
 
-在 DSH 的插件管理里打开「结束提示音」可控制总开关和子代理提示音。
+在 DSH 的插件管理里打开「回合结束提示音」的配置页，可开关「子代理完成时播放提示音」；停用该插件即可关闭全部提示音。
 
 ## 配置
 
