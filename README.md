@@ -1,8 +1,10 @@
-# 回合结束提示音 · dsh-sound-notify
+# 回合结束提示音 · dsh-astra-sound-notify
 
 当 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 的代理完成一轮工作时，在运行 Host 的电脑上播放一声短提示音。
 
 > 社区插件，不是 DeepSeek 官方产品。
+>
+> 从 v1.1.0 起本项目改名为 `dsh-astra-sound-notify`；旧名 `dsh-sound-notify` 不再使用，避免与同名社区插件混淆。
 
 ## 功能
 
@@ -15,13 +17,13 @@
 ## 安装
 
 ```text
-plugin_manager install_bundle github:camik86/dsh-sound-notify
+plugin_manager install_bundle github:camik86/dsh-astra-sound-notify
 ```
 
 或：
 
 ```bash
-dsh plugin --profile desktop add github:camik86/dsh-sound-notify
+dsh plugin --profile desktop add github:camik86/dsh-astra-sound-notify
 ```
 
 在 DSH 的插件管理里打开「回合结束提示音」的配置页，可开关「子代理完成时播放提示音」；停用该插件即可关闭全部提示音。
@@ -30,7 +32,7 @@ dsh plugin --profile desktop add github:camik86/dsh-sound-notify
 
 ```yaml
 - id: sound-notify
-  name: dsh-sound-notify
+  name: dsh-astra-sound-notify
   config:
     enabled: true
     sound: system      # system | beep | 绝对路径 .wav/.aiff
@@ -42,7 +44,7 @@ dsh plugin --profile desktop add github:camik86/dsh-sound-notify
 
 ## 诊断与测试
 
-诊断日志位于系统临时目录的 `dsh-sound-notify.log`（上限 64 KiB）。运行测试：
+诊断日志位于系统临时目录的 `dsh-astra-sound-notify.log`（上限 64 KiB）。运行测试：
 
 ```bash
 node --test

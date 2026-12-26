@@ -90,8 +90,8 @@ function findButton(node) {
 test('registers the switch on the bundle and row configuration pages', () => {
   const { slots, locales } = setup({ status: 'ready', writable: true, revision: 3, value: { notifySubagents: true } })
   assert.deepEqual(slots.map(({ options }) => [options.name, options.key]), [
-    ['plugins.bundle.config', 'dsh-sound-notify'],
-    ['plugins.row.config', 'dsh-sound-notify#sound-notify'],
+    ['plugins.bundle.config', 'dsh-astra-sound-notify'],
+    ['plugins.row.config', 'dsh-astra-sound-notify#sound-notify'],
   ])
   assert.deepEqual(locales.map(([ns, locale]) => [ns, locale]), [['soundNotify', 'en'], ['soundNotify', 'zh']])
 })

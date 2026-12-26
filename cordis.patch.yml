@@ -1,6 +1,6 @@
 - insert:
     - id: sound-notify
-      name: dsh-sound-notify
+      name: dsh-astra-sound-notify
       config:
         enabled: true
         sound: system

@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: 'dsh-sound-notify',
+  id: 'dsh-astra-sound-notify',
   factory(require) {
     const React = require('react')
     const h = React.createElement
@@ -115,12 +115,12 @@ window.__ModuleLoader__.load({
           : null
         ctx.slots.inject('plugins.bundle.config', () => ctx.slots.register({
           name: 'plugins.bundle.config',
-          key: 'dsh-sound-notify',
+          key: 'dsh-astra-sound-notify',
           locale: 'soundNotify',
         }, render))
         ctx.slots.inject('plugins.row.config', () => ctx.slots.register({
           name: 'plugins.row.config',
-          key: 'dsh-sound-notify#sound-notify',
+          key: 'dsh-astra-sound-notify#sound-notify',
           locale: 'soundNotify',
         }, render))
       },

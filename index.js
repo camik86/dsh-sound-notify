@@ -43,7 +43,7 @@ function systemSound() {
 
 // A tiny diagnostic trail, so "did the plugin see the turn end?" is answerable
 // without a debugger. Kept in the OS temp directory, never in the package.
-const LOG = join(tmpdir(), 'dsh-sound-notify.log')
+const LOG = join(tmpdir(), 'dsh-astra-sound-notify.log')
 const LOG_LIMIT = 64 * 1024
 
 function trace(line) {
